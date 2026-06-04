@@ -1,0 +1,13 @@
+node_modules/
+.env
+outputs/*
+!outputs/.gitkeep
+uploads/*
+!uploads/.gitkeep
+cache/*
+!cache/.gitkeep
+slides/deck-builder/node_modules/
+
+# 상용 폰트(TT Firs Neue)는 공개 배포 금지 — 로컬 디스크에는 두되 git 추적 제외.
+# 클론 후 디자인 시스템 스킬의 fonts/TT-Firs-Neue-Variable.otf 를 복사해 넣으세요.
+public/assets/fonts/TT-Firs-Neue-Variable.otf

@@ -1,0 +1,18 @@
+{
+  "name": "pebblous-deck-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "기획안(md/txt/자연어) → Pebblous 브랜드 발표자료(HTML + PPTX) 자동 생성 챗봇",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0",
+    "dotenv": "^17.0.0",
+    "express": "^4.21.2",
+    "multer": "^2.1.1"
+  }
+}
