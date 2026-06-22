@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pebblous-deck-agent
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: LLM_PROVIDER
+        value: anthropic
+      - key: CLAUDE_MODEL
+        value: claude-sonnet-4-6
+      - key: PARSER_FIRST
+        value: "true"
+      - key: ANTHROPIC_API_KEY
+        sync: false   # Render 대시보드에서 직접 입력 (코드에 노출 안 됨)
